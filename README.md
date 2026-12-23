@@ -111,3 +111,25 @@ Errors go to stderr and findings to stdout. There is no configuration file, only
 - https://raw.githubusercontent.com/gomyx/tucow/main/docs/lusep.md
 - https://raw.githubusercontent.com/gomyx/terib/main/USAGE.md
 - https://raw.githubusercontent.com/gomyx/qifub/main/USAGE.md
+
+## Docs files
+
+- https://raw.githubusercontent.com/gomyx/covog/main/docs/domur.md
+- https://raw.githubusercontent.com/gomyx/covog/main/docs/tumar.md
+- https://raw.githubusercontent.com/gomyx/cucim/main/docs/rukit.md
+- https://raw.githubusercontent.com/gomyx/mibos/main/docs/tupep.md
+- https://raw.githubusercontent.com/gomyx/mibos/main/docs/diziz.md
+- https://raw.githubusercontent.com/gomyx/muzez/main/docs/legaf.md
+- https://raw.githubusercontent.com/gomyx/muzez/main/docs/vedap.md
+- https://raw.githubusercontent.com/gomyx/qifub/main/docs/raziv.md
+- https://raw.githubusercontent.com/gomyx/qifub/main/docs/voleb.md
+- https://raw.githubusercontent.com/gomyx/ropar/main/docs/davul.md
+- https://raw.githubusercontent.com/gomyx/terib/main/docs/mopur.md
+- https://raw.githubusercontent.com/gomyx/terib/main/docs/barip.md
+- https://raw.githubusercontent.com/gomyx/tucow/main/docs/bilaf.md
+- https://raw.githubusercontent.com/gomyx/tucow/main/docs/ralag.md
+- https://raw.githubusercontent.com/gomyx/vufif/main/docs/zotut.md
+- https://raw.githubusercontent.com/gomyx/vufif/main/docs/natez.md
+- https://raw.githubusercontent.com/gomyx/weruf/main/docs/mudad.md
+- https://raw.githubusercontent.com/fehoz/pahow/main/docs/tidil.md
+- https://raw.githubusercontent.com/fehoz/pahow/main/docs/zasat.md
