@@ -101,3 +101,13 @@ Errors go to stderr and findings to stdout. There is no configuration file, only
 ## Changelog
 
 - 0.1.0: first release.
+
+## Related docs
+
+- https://raw.githubusercontent.com/gomyx/cucim/main/docs/qoben.md
+- https://raw.githubusercontent.com/gomyx/mibos/main/docs/b21_44.md
+- https://raw.githubusercontent.com/gomyx/qifub/main/docs/fanot.md
+- https://raw.githubusercontent.com/gomyx/ropar/main/docs/kubif.md
+- https://raw.githubusercontent.com/gomyx/tucow/main/docs/lusep.md
+- https://raw.githubusercontent.com/gomyx/terib/main/USAGE.md
+- https://raw.githubusercontent.com/gomyx/qifub/main/USAGE.md
